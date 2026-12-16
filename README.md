@@ -8,7 +8,7 @@ weighted least-squares multilateration to report a 3-D source position in
 about 60 ms end-to-end on a laptop CPU.
 
 **Built by Sai Harshavardhan** ·
-[GitHub](https://github.com/HarshaVardhan3002/GunShot_Detection)
+[GitHub](https://github.com/HV3002/GunShot_Detection)
 
 ---
 
@@ -20,7 +20,7 @@ multi-channel audio on the fly and runs the real detection + localization
 pipeline on it.
 
 ```bash
-git clone https://github.com/HarshaVardhan3002/GunShot_Detection.git
+git clone https://github.com/HV3002/GunShot_Detection.git
 cd GunShot_Detection
 pip install -r requirements.txt
 python web_app.py
